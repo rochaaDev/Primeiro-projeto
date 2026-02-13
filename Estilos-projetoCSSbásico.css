@@ -1,0 +1,131 @@
+* { font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.imagemlogo {
+    width: 595.18px;
+    height: 500px;
+    margin-left: 121px;
+    display: inline-block;
+    margin-top: 163px;
+}
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+.link-reader {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 40px;
+    cursor: pointer;
+    color: #17233D;
+    margin-right: 23px;
+
+}
+
+.funciona {
+    color: #FFFFFF ;
+    background-color: #6FBF44;
+    width: 124px;
+    height: 51px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 25px;
+    
+    
+}
+
+section {
+    display: inline-block;
+    margin-left: 80px;
+    width: 670px;
+
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    color:#161A49;
+    word-spacing: 0.6px;
+    letter-spacing: 0.596154px;
+
+}
+
+p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    color: #4B505A;
+    margin-top: 35px;
+   margin-bottom: 62px;
+  
+
+}
+
+
+.vaimano {
+    font-weight: 500;
+    font-size: 18px;
+    cursor: pointer;
+    color: #6FBF44;
+    border: none;
+    background: transparent;
+
+
+}
+
+@media screen and (max-width: 600px) {
+        .link-reader {
+            display: none;
+    }
+
+        .funciona {
+            display: block;
+            margin-top: 6px;
+            margin-right: 0px;
+        }
+
+        h1 {
+            font-weight: 800;
+            font-size: 30px;
+            line-height: 30px;
+            text-align: center;
+            margin-top: 75px;
+        }
+
+        p {
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 33px;
+            text-align: center;
+        }
+
+        .vaimano {
+            display: block;
+            margin: 0 auto;
+           
+            
+        }
+
+        .imagemlogo {
+            margin: 0 auto;
+            display: block;
+            position: static;
+
+        }
+         .bora {
+            position: relative;
+           
+            
+
+        }    
+            
+        
+}
